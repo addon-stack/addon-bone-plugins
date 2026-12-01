@@ -1,3 +1,9 @@
+## 0.6.5 (2026-12-01)
+
+### 📦 Dependencies
+
+- update dependencies ([83dfd3f](https://github.com/addon-stack/addon-bone-plugins/commit/83dfd3f))
+
 ## 0.6.4 (2026-11-11)
 
 ### 📦 Dependencies
