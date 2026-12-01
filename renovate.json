@@ -54,6 +54,16 @@
       "groupSingleUpdates": true
     },
     {
+      "description": "Keep remote config on type-fest 5 until TypeScript 6 is supported.",
+      "matchFileNames": [
+        "packages/@adnbn/plugin-remote-config/package.json"
+      ],
+      "matchPackageNames": [
+        "type-fest"
+      ],
+      "allowedVersions": "^5.0.0"
+    },
+    {
       "description": "Keep Chrome types aligned across plugins, root tooling and consumer fixtures.",
       "matchPackageNames": [
         "@types/chrome"
