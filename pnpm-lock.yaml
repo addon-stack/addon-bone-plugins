@@ -34,8 +34,8 @@ importers:
         specifier: ^0.2.36
         version: 0.2.39(@swc/core@1.16.2(@swc/helpers@0.5.23))
       '@types/chrome':
-        specifier: ^0.3.9
-        version: 0.3.9
+        specifier: ^0.3.10
+        version: 0.3.10
       '@types/jest':
         specifier: ^30.0.0
         version: 30.0.0
@@ -85,18 +85,18 @@ importers:
         specifier: ^0.5.4
         version: 0.5.4
       '@addon-core/storage':
-        specifier: ^0.8.6
-        version: 0.8.6(@types/chrome@0.3.9)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(typescript@5.9.3)
+        specifier: ^0.8.7
+        version: 0.8.7(@types/chrome@0.3.10)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(typescript@5.9.3)
       webext-patterns:
         specifier: ^3.0.0
         version: 3.0.0
     devDependencies:
       '@types/chrome':
-        specifier: ^0.3.9
-        version: 0.3.9
+        specifier: ^0.3.10
+        version: 0.3.10
       adnbn:
         specifier: ^0.16.1
-        version: 0.16.1(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@rsbuild/core@2.2.1)(@swc/helpers@0.5.23)(@types/chrome@0.3.9)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(supports-color@8.1.1)(webpack@5.110.2(@swc/core@1.16.2(@swc/helpers@0.5.23))(csso@5.0.5)(postcss@8.5.30))
+        version: 0.16.1(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@rsbuild/core@2.2.1)(@swc/helpers@0.5.23)(@types/chrome@0.3.10)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(supports-color@8.1.1)(webpack@5.110.2(@swc/core@1.16.2(@swc/helpers@0.5.23))(csso@5.0.5)(postcss@8.5.30))
 
   packages/@adnbn/plugin-remote-config:
     dependencies:
@@ -104,8 +104,8 @@ importers:
         specifier: ^0.13.0
         version: 0.13.0
       '@addon-core/storage':
-        specifier: ^0.8.6
-        version: 0.8.6(@types/chrome@0.3.9)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(typescript@5.9.3)
+        specifier: ^0.8.7
+        version: 0.8.7(@types/chrome@0.3.10)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(typescript@5.9.3)
       dot-prop:
         specifier: ^10.2.0
         version: 10.2.0
@@ -117,8 +117,8 @@ importers:
         specifier: 1.7.12
         version: 1.7.12(@swc/helpers@0.5.23)
       '@types/chrome':
-        specifier: ^0.3.9
-        version: 0.3.9
+        specifier: ^0.3.10
+        version: 0.3.10
       '@types/react':
         specifier: ^19.0.0
         version: 19.2.18
@@ -127,7 +127,7 @@ importers:
         version: 19.2.7(@types/react@19.2.18)
       adnbn:
         specifier: ^0.16.1
-        version: 0.16.1(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@rsbuild/core@2.2.1)(@swc/helpers@0.5.23)(@types/chrome@0.3.9)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(webpack@5.110.2(@swc/core@1.16.2(@swc/helpers@0.5.23))(csso@5.0.5)(postcss@8.5.30))
+        version: 0.16.1(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@rsbuild/core@2.2.1)(@swc/helpers@0.5.23)(@types/chrome@0.3.10)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(webpack@5.110.2(@swc/core@1.16.2(@swc/helpers@0.5.23))(csso@5.0.5)(postcss@8.5.30))
       react:
         specifier: 19.2.5
         version: 19.2.5
@@ -141,11 +141,11 @@ importers:
         specifier: workspace:*
         version: link:../../../packages/@adnbn/plugin-reg-cs
       '@types/chrome':
-        specifier: 0.3.9
-        version: 0.3.9
+        specifier: 0.3.10
+        version: 0.3.10
       adnbn:
         specifier: 0.16.1
-        version: 0.16.1(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@rsbuild/core@2.2.1)(@swc/helpers@0.5.23)(@types/chrome@0.3.9)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(webpack@5.110.2(@swc/core@1.16.2(@swc/helpers@0.5.23))(csso@5.0.5)(postcss@8.5.30))
+        version: 0.16.1(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@rsbuild/core@2.2.1)(@swc/helpers@0.5.23)(@types/chrome@0.3.10)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(webpack@5.110.2(@swc/core@1.16.2(@swc/helpers@0.5.23))(csso@5.0.5)(postcss@8.5.30))
       react:
         specifier: 19.2.5
         version: 19.2.5
@@ -178,11 +178,11 @@ importers:
         specifier: 1.7.12
         version: 1.7.12(@swc/helpers@0.5.23)
       '@types/chrome':
-        specifier: 0.3.9
-        version: 0.3.9
+        specifier: 0.3.10
+        version: 0.3.10
       adnbn:
         specifier: 0.16.1
-        version: 0.16.1(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@rsbuild/core@2.2.1)(@swc/helpers@0.5.23)(@types/chrome@0.3.9)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(webpack@5.110.2(@swc/core@1.16.2(@swc/helpers@0.5.23))(csso@5.0.5)(postcss@8.5.30))
+        version: 0.16.1(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@rsbuild/core@2.2.1)(@swc/helpers@0.5.23)(@types/chrome@0.3.10)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(webpack@5.110.2(@swc/core@1.16.2(@swc/helpers@0.5.23))(csso@5.0.5)(postcss@8.5.30))
       react:
         specifier: 19.2.5
         version: 19.2.5
@@ -232,8 +232,8 @@ packages:
   '@addon-core/inject-script@0.5.4':
     resolution: {integrity: sha512-45Z4WHWsXG3170hgk9milqZ1x1/CIt2/aXN9/Upzr0yxuyHlzOJA8k5Nafqzku6rYkXzYwpAyrVkyz06UZdt3w==}
 
-  '@addon-core/storage@0.8.6':
-    resolution: {integrity: sha512-w1JrGg9t6IOeaiajPsr6c5aKRsR/KGmg47xhRDqVLFXq4mM86WOuR5ox3A0gOGaMxmUrL4FG+IMhX1WNj5XTcA==}
+  '@addon-core/storage@0.8.7':
+    resolution: {integrity: sha512-Nx66CY/H9BF11sa1nwQrcVYzSRCwXXlfwoJImAZB9y/1mrfN4+P8Yak53GOhmPd4Pm2CjU4uKX/+/g5I1BIMgA==}
     peerDependencies:
       '@types/chrome': '*'
       '@types/react': ^18.0.0 || ^19.0.0
@@ -1948,8 +1948,8 @@ packages:
   '@types/babel__traverse@7.28.0':
     resolution: {integrity: sha512-8PvcXf70gTDZBgt9ptxJ8elBeBjcLOAcOtoO/mPJjtji1+CdGbHgm77om1GrsPxsiE+uXIpNSK64UYaIwQXd4Q==}
 
-  '@types/chrome@0.3.9':
-    resolution: {integrity: sha512-zZP3RKBKKMOid/kHMdZ2y86bufkh4MGGXa9PE/prbqZGWW4jp+2dFVf8ztUVO9QhwCz6Dy2VYQst3pgFjy2HzQ==}
+  '@types/chrome@0.3.10':
+    resolution: {integrity: sha512-hDbSZEGS5M89m2NiUliZNYjaLE9f2cKuJnjlk3gVMwtvTNvPA3xm3K8t0Pa6V5X9xsrvqJz3A5lGqUdaccoslw==}
 
   '@types/connect@3.4.38':
     resolution: {integrity: sha512-K6uROf1LD88uDQqJCktA4yzL1YYAK6NgfsI0v/mTgyPKWsX1CnJ0XPSDhViejru1GcRkLWb8RlzFYJRqGUbaug==}
@@ -4544,11 +4544,11 @@ snapshots:
 
   '@addon-core/browser@0.12.0':
     dependencies:
-      '@types/chrome': 0.3.9
+      '@types/chrome': 0.3.10
 
   '@addon-core/browser@0.13.0':
     dependencies:
-      '@types/chrome': 0.3.9
+      '@types/chrome': 0.3.10
 
   '@addon-core/inject-css@0.4.4':
     dependencies:
@@ -4558,10 +4558,10 @@ snapshots:
     dependencies:
       '@addon-core/browser': 0.13.0
 
-  '@addon-core/storage@0.8.6(@types/chrome@0.3.9)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(typescript@5.9.3)':
+  '@addon-core/storage@0.8.7(@types/chrome@0.3.10)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(typescript@5.9.3)':
     dependencies:
       '@addon-core/browser': 0.13.0
-      '@types/chrome': 0.3.9
+      '@types/chrome': 0.3.10
       dequal: 2.0.3
       react: 19.2.5
       react-dom: 19.2.5(react@19.2.5)
@@ -4570,10 +4570,10 @@ snapshots:
       '@types/react-dom': 19.2.7(@types/react@19.2.18)
       typescript: 5.9.3
 
-  '@addon-core/storage@0.8.6(@types/chrome@0.3.9)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(typescript@5.9.3)':
+  '@addon-core/storage@0.8.7(@types/chrome@0.3.10)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(typescript@5.9.3)':
     dependencies:
       '@addon-core/browser': 0.13.0
-      '@types/chrome': 0.3.9
+      '@types/chrome': 0.3.10
       dequal: 2.0.3
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
@@ -6663,7 +6663,7 @@ snapshots:
     dependencies:
       '@babel/types': 7.29.8
 
-  '@types/chrome@0.3.9':
+  '@types/chrome@0.3.10':
     dependencies:
       '@types/har-format': 1.2.16
 
@@ -7007,17 +7007,17 @@ snapshots:
       loader-utils: 2.0.4
       regex-parser: 2.3.1
 
-  adnbn@0.16.1(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@rsbuild/core@2.2.1)(@swc/helpers@0.5.23)(@types/chrome@0.3.9)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(webpack@5.110.2(@swc/core@1.16.2(@swc/helpers@0.5.23))(csso@5.0.5)(postcss@8.5.30)):
+  adnbn@0.16.1(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@rsbuild/core@2.2.1)(@swc/helpers@0.5.23)(@types/chrome@0.3.10)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(supports-color@8.1.1)(webpack@5.110.2(@swc/core@1.16.2(@swc/helpers@0.5.23))(csso@5.0.5)(postcss@8.5.30)):
     dependencies:
       '@addon-core/browser': 0.12.0
       '@addon-core/inject-script': 0.5.4
-      '@addon-core/storage': 0.8.6(@types/chrome@0.3.9)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(typescript@5.9.3)
+      '@addon-core/storage': 0.8.7(@types/chrome@0.3.10)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(typescript@5.9.3)
       '@rsdoctor/rspack-plugin': 1.6.3(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@rsbuild/core@2.2.1)(@rspack/core@1.7.12(@swc/helpers@0.5.23))(supports-color@8.1.1)(webpack@5.110.2(@swc/core@1.16.2(@swc/helpers@0.5.23))(csso@5.0.5)(postcss@8.5.30))
       '@rspack/core': 1.7.12(@swc/helpers@0.5.23)
       '@rspack/lite-tapable': 1.1.0
       '@rspackjs/plugin-html-tags': 1.0.0(@rspack/core@1.7.12(@swc/helpers@0.5.23))
       '@svgr/webpack': 8.1.0(supports-color@8.1.1)(typescript@5.9.3)
-      '@types/chrome': 0.3.9
+      '@types/chrome': 0.3.10
       c12: 3.3.4
       cac: 6.7.14
       consola: 3.4.2
@@ -7063,17 +7063,17 @@ snapshots:
       - utf-8-validate
       - webpack
 
-  adnbn@0.16.1(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@rsbuild/core@2.2.1)(@swc/helpers@0.5.23)(@types/chrome@0.3.9)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(supports-color@8.1.1)(webpack@5.110.2(@swc/core@1.16.2(@swc/helpers@0.5.23))(csso@5.0.5)(postcss@8.5.30)):
+  adnbn@0.16.1(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@rsbuild/core@2.2.1)(@swc/helpers@0.5.23)(@types/chrome@0.3.10)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(supports-color@8.1.1)(webpack@5.110.2(@swc/core@1.16.2(@swc/helpers@0.5.23))(csso@5.0.5)(postcss@8.5.30)):
     dependencies:
       '@addon-core/browser': 0.12.0
       '@addon-core/inject-script': 0.5.4
-      '@addon-core/storage': 0.8.6(@types/chrome@0.3.9)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(typescript@5.9.3)
+      '@addon-core/storage': 0.8.7(@types/chrome@0.3.10)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(typescript@5.9.3)
       '@rsdoctor/rspack-plugin': 1.6.3(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@rsbuild/core@2.2.1)(@rspack/core@1.7.12(@swc/helpers@0.5.23))(supports-color@8.1.1)(webpack@5.110.2(@swc/core@1.16.2(@swc/helpers@0.5.23))(csso@5.0.5)(postcss@8.5.30))
       '@rspack/core': 1.7.12(@swc/helpers@0.5.23)
       '@rspack/lite-tapable': 1.1.0
       '@rspackjs/plugin-html-tags': 1.0.0(@rspack/core@1.7.12(@swc/helpers@0.5.23))
       '@svgr/webpack': 8.1.0(supports-color@8.1.1)(typescript@5.9.3)
-      '@types/chrome': 0.3.9
+      '@types/chrome': 0.3.10
       c12: 3.3.4
       cac: 6.7.14
       consola: 3.4.2

@@ -66,11 +66,11 @@
     "@addon-core/browser": "^0.13.0",
     "@addon-core/inject-css": "^0.4.4",
     "@addon-core/inject-script": "^0.5.4",
-    "@addon-core/storage": "^0.8.6",
+    "@addon-core/storage": "^0.8.7",
     "webext-patterns": "^3.0.0"
   },
   "devDependencies": {
-    "@types/chrome": "^0.3.9",
+    "@types/chrome": "^0.3.10",
     "adnbn": "^0.16.1"
   },
   "peerDependencies": {
