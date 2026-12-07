@@ -1,3 +1,9 @@
+## 0.6.8 (2026-12-07)
+
+### 📦 Dependencies
+
+- update dependencies ([e786d41](https://github.com/addon-stack/addon-bone-plugins/commit/e786d41))
+
 ## 0.6.7 (2026-12-01)
 
 ### 📦 Dependencies

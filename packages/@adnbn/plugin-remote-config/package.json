@@ -1,6 +1,6 @@
 {
   "name": "@adnbn/plugin-remote-config",
-  "version": "0.6.5",
+  "version": "0.6.6",
   "description": "Remote config plugin for Addon Bone",
   "keywords": [
     "adnbn",
