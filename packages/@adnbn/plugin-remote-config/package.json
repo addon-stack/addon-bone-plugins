@@ -69,7 +69,7 @@
   },
   "dependencies": {
     "@addon-core/browser": "^0.13.0",
-    "@addon-core/storage": "^0.8.7",
+    "@addon-core/storage": "^0.8.8",
     "dot-prop": "^10.2.0",
     "type-fest": "^5.10.0"
   },
